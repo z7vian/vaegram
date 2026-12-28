@@ -2,8 +2,8 @@
 
 <h1>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rjriajul/vaegram/main/.github/readme/wordmark-white.svg">
-    <img src="https://raw.githubusercontent.com/rjriajul/vaegram/main/.github/readme/wordmark-ink.svg" alt="vaegram" width="400">
+    <source media="(prefers-color-scheme: dark)" srcset=".github/readme/wordmark-white.svg">
+    <img src=".github/readme/wordmark-ink.svg" alt="vaegram" width="400">
   </picture>
 </h1>
 
@@ -17,10 +17,10 @@
 [Documentation](https://docs.rs/vaegram) • [Examples](https://github.com/rjriajul/vaegram/tree/main/examples) • [Changelog](https://github.com/rjriajul/vaegram/blob/main/CHANGELOG.md)
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rjriajul/vaegram/main/.github/readme/demo-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/rjriajul/vaegram/main/.github/readme/demo-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rjriajul/vaegram/main/.github/readme/demo-dark.svg">
-  <img src="https://raw.githubusercontent.com/rjriajul/vaegram/main/.github/readme/demo-light.svg" alt="The /start handler in Rust, and the bot answering Hello from vaegram! in Telegram" width="880">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset=".github/readme/demo-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset=".github/readme/demo-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/demo-dark.svg">
+  <img src=".github/readme/demo-light.svg" alt="The /start handler in Rust, and the bot answering Hello from vaegram! in Telegram" width="880">
 </picture>
 
 </div>
@@ -64,10 +64,10 @@ Get the `api_id` and `api_hash` from [my.telegram.org](https://my.telegram.org),
 `Client::recording()` gives you a client that never connects. Feed it a message, then check what your bot sent.
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rjriajul/vaegram/main/.github/readme/test-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/rjriajul/vaegram/main/.github/readme/test-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rjriajul/vaegram/main/.github/readme/test-dark.svg">
-  <img src="https://raw.githubusercontent.com/rjriajul/vaegram/main/.github/readme/test-light.svg" alt="A test feeds /start to the bot and checks that it answered Welcome!, with no token and no network" width="880">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset=".github/readme/test-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset=".github/readme/test-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/test-dark.svg">
+  <img src=".github/readme/test-light.svg" alt="A test feeds /start to the bot and checks that it answered Welcome!, with no token and no network" width="880">
 </picture>
 
 The whole test: [examples/test_kit.rs](https://github.com/rjriajul/vaegram/blob/main/examples/test_kit.rs).
@@ -78,10 +78,10 @@ Record the bot once against Telegram. After that, the same handlers run against 
 network. A recording holds the chats and messages it saw, so treat it like the data itself.
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rjriajul/vaegram/main/.github/readme/replay-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/rjriajul/vaegram/main/.github/readme/replay-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rjriajul/vaegram/main/.github/readme/replay-dark.svg">
-  <img src="https://raw.githubusercontent.com/rjriajul/vaegram/main/.github/readme/replay-light.svg" alt="A bot is recorded once against Telegram, and the recording is replayed offline in later tests" width="880">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset=".github/readme/replay-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset=".github/readme/replay-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/replay-dark.svg">
+  <img src=".github/readme/replay-light.svg" alt="A bot is recorded once against Telegram, and the recording is replayed offline in later tests" width="880">
 </picture>
 
 The whole loop: [examples/replay_test.rs](https://github.com/rjriajul/vaegram/blob/main/examples/replay_test.rs).
@@ -92,10 +92,10 @@ The whole loop: [examples/replay_test.rs](https://github.com/rjriajul/vaegram/bl
 or one of your choices, and can ask again when it doesn't fit.
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rjriajul/vaegram/main/.github/readme/conversation-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/rjriajul/vaegram/main/.github/readme/conversation-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rjriajul/vaegram/main/.github/readme/conversation-dark.svg">
-  <img src="https://raw.githubusercontent.com/rjriajul/vaegram/main/.github/readme/conversation-light.svg" alt="A signup written as one function: the bot asks for a name and an age and waits for each answer" width="880">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset=".github/readme/conversation-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset=".github/readme/conversation-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/conversation-dark.svg">
+  <img src=".github/readme/conversation-light.svg" alt="A signup written as one function: the bot asks for a name and an age and waits for each answer" width="880">
 </picture>
 
 With buttons, a time limit and `/cancel`: [examples/conversation.rs](https://github.com/rjriajul/vaegram/blob/main/examples/conversation.rs).
@@ -106,10 +106,10 @@ When Telegram answers FLOOD_WAIT, vaegram waits that long and sends the request 
 waits of up to a minute, five times per request. A longer wait comes back to you as an error.
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rjriajul/vaegram/main/.github/readme/wait-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/rjriajul/vaegram/main/.github/readme/wait-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rjriajul/vaegram/main/.github/readme/wait-dark.svg">
-  <img src="https://raw.githubusercontent.com/rjriajul/vaegram/main/.github/readme/wait-light.svg" alt="Telegram answers FLOOD_WAIT, vaegram waits 5 seconds and sends the message again" width="880">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset=".github/readme/wait-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset=".github/readme/wait-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/wait-dark.svg">
+  <img src=".github/readme/wait-light.svg" alt="Telegram answers FLOOD_WAIT, vaegram waits 5 seconds and sends the message again" width="880">
 </picture>
 
 ### See which button is wrong
@@ -117,10 +117,10 @@ waits of up to a minute, five times per request. A longer wait comes back to you
 A keyboard is checked before it is sent, and the error names the row and the button.
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rjriajul/vaegram/main/.github/readme/keyboard-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/rjriajul/vaegram/main/.github/readme/keyboard-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rjriajul/vaegram/main/.github/readme/keyboard-dark.svg">
-  <img src="https://raw.githubusercontent.com/rjriajul/vaegram/main/.github/readme/keyboard-light.svg" alt="A button with too much data is refused before sending, and the error names its row and its text" width="880">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset=".github/readme/keyboard-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset=".github/readme/keyboard-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/keyboard-dark.svg">
+  <img src=".github/readme/keyboard-light.svg" alt="A button with too much data is refused before sending, and the error names its row and its text" width="880">
 </picture>
 
 ## Also included
