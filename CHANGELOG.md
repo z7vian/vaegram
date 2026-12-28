@@ -23,6 +23,7 @@ and the crate follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 - `get_chat_history(..).fetch_extras(false)` and `get_messages_without_extras` skip the lookups that `fetch_replies`,
   `fetch_topics`, `fetch_stories` and `fetch_stickers` ask for.
 - `StickerSetRef::dice` names the sticker set of a dice emoji, `Sticker::set_title` the title of a sticker's set.
+- `FileLocation` parses from a file id: `file_id.parse::<FileLocation>()`.
 - `MessageReactions::recent_reactions`: who reacted last, and with what.
 - `ChatPhoto::stripped_thumbnail`: the tiny preview of a profile photo, without a download.
 - `RetryContext::slow_mode_wait` tells a chat's slow mode apart from a FLOOD_WAIT.
